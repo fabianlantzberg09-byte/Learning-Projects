@@ -1,0 +1,16 @@
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\bin\Debug\net10.0\Von der Erde zum Saturn in C#.exe
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\bin\Debug\net10.0\Von der Erde zum Saturn in C#.deps.json
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\bin\Debug\net10.0\Von der Erde zum Saturn in C#.runtimeconfig.json
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\bin\Debug\net10.0\Von der Erde zum Saturn in C#.runtimeconfig.dev.json
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\bin\Debug\net10.0\Von der Erde zum Saturn in C#.dll
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\bin\Debug\net10.0\Von der Erde zum Saturn in C#.pdb
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\Von der Erde zum Saturn in C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\Von der Erde zum Saturn in C#.AssemblyInfoInputs.cache
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\Von der Erde zum Saturn in C#.AssemblyInfo.cs
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\Von der Erde zum Saturn in C#.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\Von der Erde zum Saturn in C#.dll
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\refint\Von der Erde zum Saturn in C#.dll
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\Von der Erde zum Saturn in C#.pdb
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\Von der Erde zum Saturn in C#.genruntimeconfig.cache
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\ref\Von der Erde zum Saturn in C#.dll
+C:\Users\pc\Desktop\Projects\C#\Von der Erde zum Saturn in C#\obj\Debug\net10.0\Von der .7DE84E98.Up2Date
